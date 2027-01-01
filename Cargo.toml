@@ -1,10 +1,9 @@
 [package]
 name = "minlin"
-version = "0.5.2"
+version = "0.5.3"
 edition = "2024"
 license-file = "LICENSE"
 description = "Rust library with minimal linear algebra made to be as convinient as possible."
-homepage = "https://github.com/BonnyAD9/minlin"
 repository = "https://github.com/BonnyAD9/minlin"
 readme = "README.md"
 
